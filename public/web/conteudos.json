@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-03T07:26:24Z",
+ "atualizado": "2026-12-04T07:57:44Z",
  "itens": [
+  {
+   "f": "speedrun",
+   "t": "Any% Glitchless em 40min 58s",
+   "u": "https://www.speedrun.com/darksouls3/runs/yowj235z",
+   "d": "2026-12-03T14:57:40Z",
+   "a": "olzku23"
+  },
+  {
+   "f": "speedrun",
+   "t": "Any% Restricted em 33min 38s",
+   "u": "https://www.speedrun.com/darksouls3/runs/yl84pjnz",
+   "d": "2026-12-03T14:17:40Z",
+   "a": "ingaz06"
+  },
   {
    "f": "steam",
    "t": "Для Dark Souls 3 в декабре выйдет мод с полноценной трассировкой пути - RTX 5080 обеспечивает до 100 FPS в 1440p",
@@ -22,20 +36,6 @@
    "u": "https://www.speedrun.com/darksouls3/runs/m7kp21wz",
    "d": "2026-11-29T11:23:45Z",
    "a": "UrgentStream"
-  },
-  {
-   "f": "speedrun",
-   "t": "All Bosses em 1h 12min 07s",
-   "u": "https://www.speedrun.com/darksouls3/runs/y61399pm",
-   "d": "2026-11-29T10:11:33Z",
-   "a": "koksutle"
-  },
-  {
-   "f": "speedrun",
-   "t": "Any% Restricted em 34min 36s",
-   "u": "https://www.speedrun.com/darksouls3/runs/z5q1xdnz",
-   "d": "2026-11-27T22:05:24Z",
-   "a": "ingaz06"
   },
   {
    "f": "reddit",
