@@ -1,6 +1,14 @@
 {
- "atualizado": "2026-12-17T22:07:50Z",
+ "atualizado": "2026-12-18T12:50:05Z",
  "itens": [
+  {
+   "f": "steam",
+   "t": "Трилогия Dark Souls может выйти на Nintendo Switch 2 после релиза Duskbloods",
+   "u": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1852363463736190",
+   "d": "2026-12-18T09:34:11Z",
+   "a": "PlayGround.ru - официальная группа",
+   "r": "В сети появилась информация о том, что серия Dark Souls готовится к выходу на Nintendo Switch 2. Согласно сообщению, игры должны появиться на консоли после запуска Duskbloods.…"
+  },
   {
    "f": "speedrun",
    "t": "Any% Glitchless em 46min 50s",
@@ -102,14 +110,6 @@
    "d": "2026-10-30T10:49:46Z",
    "a": "PlayGround.ru - официальная группа",
    "r": "FromSoftware временно отключила серверы Dark Souls 2 и Dark Souls 3. Разработчики сообщили, что обнаружили техническую проблему, из-за которой решили приостановить работу сетевых…"
-  },
-  {
-   "f": "steam",
-   "t": "A new Dark Souls 3 lighting tool is giving modders the power to make next-gen facelifts of the FromSoft classic",
-   "u": "https://steamstore-a.akamaihd.net/news/externalpost/PC%20Gamer/1805065414312971",
-   "d": "2025-07-13T22:15:51Z",
-   "a": "PC Gamer",
-   "r": "FromSoftserve on YouTube posted a preview of his upcoming Dark Souls 3 lighting engine mod on July 6, showcasing an in-depth look at DS3 re-imagined with vastly improved lighting…"
   }
  ]
 }
