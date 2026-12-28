@@ -1,6 +1,14 @@
 {
- "atualizado": "2026-12-27T22:18:41Z",
+ "atualizado": "2026-12-28T22:30:34Z",
  "itens": [
+  {
+   "f": "steam",
+   "t": "Switch 2 запускает игры из Steam локально: Steamgrator+Wine+FEX - но нужен джейлбрейк, который Nintendo уже исправила",
+   "u": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1852363463771203",
+   "d": "2026-12-28T12:04:43Z",
+   "a": "PlayGround.ru - официальная группа",
+   "r": "Разработчики и моддеры с момента первого джейлбрейка Nintendo Switch 2 вытворяют с консолью самые неожиданные вещи, и вот новый рекорд: портативка теперь может запускать игры из…"
+  },
   {
    "f": "speedrun",
    "t": "All Bosses Glitchless em 1h 20min 25s",
@@ -102,14 +110,6 @@
    "u": "https://www.reddit.com/r/darksouls3/comments/1xsh85l/in_remembrence_of_the_fallen_servers_of_ds3_3/",
    "d": "2026-11-10T08:00:44Z",
    "a": "/u/Sheesh_qidihdaw"
-  },
-  {
-   "f": "steam",
-   "t": "Серверы Dark Souls 2 и Dark Souls 3 внезапно отключили на всех платформах",
-   "u": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1847920302238068",
-   "d": "2026-10-30T10:49:46Z",
-   "a": "PlayGround.ru - официальная группа",
-   "r": "FromSoftware временно отключила серверы Dark Souls 2 и Dark Souls 3. Разработчики сообщили, что обнаружили техническую проблему, из-за которой решили приостановить работу сетевых…"
   }
  ]
 }
