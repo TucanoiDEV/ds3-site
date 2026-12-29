@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-28T22:30:34Z",
+ "atualizado": "2026-12-29T19:59:43Z",
  "itens": [
+  {
+   "f": "speedrun",
+   "t": "Any% Current Patch em 32min 36s",
+   "u": "https://www.speedrun.com/darksouls3/runs/m7kd7w9z",
+   "d": "2026-12-29T16:20:34Z",
+   "a": "0bryGGa"
+  },
   {
    "f": "steam",
    "t": "Switch 2 запускает игры из Steam локально: Steamgrator+Wine+FEX - но нужен джейлбрейк, который Nintendo уже исправила",
@@ -29,13 +36,6 @@
    "u": "https://www.speedrun.com/darksouls3/runs/yj0lqedz",
    "d": "2026-12-26T18:04:33Z",
    "a": "lingyu"
-  },
-  {
-   "f": "speedrun",
-   "t": "All Bosses (No DLC) em 51min 03s",
-   "u": "https://www.speedrun.com/darksouls3/runs/m3pgj2gz",
-   "d": "2026-12-18T18:03:47Z",
-   "a": "ingaz06"
   },
   {
    "f": "steam",
